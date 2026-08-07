@@ -309,7 +309,7 @@ setup(
             'pyparsing>=3.1.4',
             'Brotli==1.1.0',
             'blinker==1.7.0',  # Newer ones had issues
-            'h2==4.1.0',
+            'h2==4.4.1',
             'hpack==4.0.0',
             'hyperframe==6.0.1',
             'kaitaistruct==0.10',
