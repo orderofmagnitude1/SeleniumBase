@@ -313,7 +313,7 @@ setup(
             'hpack==4.0.0',
             'hyperframe==6.0.1',
             'kaitaistruct==0.10',
-            'pyasn1==0.6.1',
+            'pyasn1==0.6.4',
             'zstandard>=0.23.0',
         ],
     },
