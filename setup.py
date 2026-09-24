@@ -310,7 +310,7 @@ setup(
             'Brotli==1.1.0',
             'blinker==1.7.0',  # Newer ones had issues
             'h2==4.1.0',
-            'hpack==4.0.0',
+            'hpack==4.2.0',
             'hyperframe==6.0.1',
             'kaitaistruct==0.10',
             'pyasn1==0.6.1',
